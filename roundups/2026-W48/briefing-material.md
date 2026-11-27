@@ -1,0 +1,84 @@
+# Industry Briefing Material — 2026-W48
+
+_Generated 2026-11-27 11:12 UTC. Raw ranked material._
+
+This is the input for the Friday briefing. The final briefing is written in-session in BimaKavach voice from the stories below.
+
+## Headline candidates (top stories this week)
+
+- **IRDAI fined Star Health Rs 2 crore penalty for unfair claim deductions & rejections; what policyholders should know?**  
+  _Deccan Herald_ · 2026-11-22 · score 24
+  https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeTFkSWxjOWN0NU9VbjRXUFUzdXhRdUdEVU5vVUpFMURYcHRJWGRVVUdfbGlEaVl2U1hwS2VJdlc1LU5mODg1UHZHSng4S1NXUWNLT1JQVGhpdVJYMGVzYXExX1ZGOWVTd1daNDdSN25NRkRiLTJEZ3JPODVGT1NBcTYxTFktWVYwRlpqVFFFTDZPMWRxTDI4U2JVSklFeUlLVmZrVVF1WGZpNU9JYlJuN0NtMUFRblNUU2N6S1V3bC1UeGFydDZncU5feVN6N0hZOVU2MHZpVUNkR2N4SHlxNjBVZEVHd1MxQWQ2ZkdJOElwRlhZSGZjYmM2Yw?oc=5
+- **General Insurance Council Entrusts Zurich Kotak General Insurance with Grievance Redressal Camp in Dehradun Under the Guidance of IRDAI**  
+  _https://www.indiagazette.com/_ · 2026-11-24 · score 24
+  https://news.google.com/rss/articles/CBMiiwJBVV95cUxONkJoSUV5VTFiYnYxa3RCeC1jZWkyRnN4c1lmY0FTZ1k4cDYwckVlZnNhS0VTdi1LT1liaUZMR2JjTWFwTUQxc3FfUk5ITThDRUxMcC15YWI5ZmY0NEdENG9kTEdpYXZkMWRWeDQyYVFzeTNEbFdMaFBtODRpVW01ZDNoeUx1aVo3TE96QlZ4QzZKNnlIZ1I2enFSWjVtUFRjR2tHZGJISFVxbmRTQVVuaTBjRE5yQUJYR1QyLVBwZkFWaHhpNk9MaXpYcDRVTXhUSzJtTXdpRE5OTmJjbVFKRC1MbVhseEV3ZDRscXFoSGxFak1rZF9jZlpNLVYySU9TY29rZjRfeHd2MVE?oc=5
+- **IRDAI and General Insurance Council Along with Universal Sompo General Insurance Concludes Grievance Redressal Camp in Amaravati**  
+  _Business Standard_ · 2026-11-23 · score 19
+  https://news.google.com/rss/articles/CBMiswJBVV95cUxNbnFweTBsQkhhZGFrdUhTMmZ6WTVhdlZiTklhQ1J6LWZ3bFNqbGYyOXV6VWp1WjhOMGRCOWtWQ1pHbXVVLXJpbmlEUXFzMXRpUTgtaEg2MkFCb3VGdlc4WmFrMnRONWdrTzBDY3E0bGhlU19GTTlac1N6SkFsRHljNUJ3WG1MVWNkSUZsbTFkY1NEU0RJSWRnMXVtSFpZUWhsWmkwOFBOeWlNazlmUE5ERDk1dzNDZUlxN0IyRzdmbTB6ZUF6eTRwWW44cGJJek9iMTFKa1JYbUxaOWkzNDRnd215UEJtb2JJMGRtS0xld3hjTS00Y2JYYktsWUVsemlFOXZ5M1JSS3I3dElWNFRMX1JoMkR3V1AxS0dqZ21kRVU2QXUyX0R6cDVjZGtmWFJaRUM40gG4AkFVX3lxTE9scUlZb0E3N1gweUZHaXdQM21QYWhHVnRkbkJuVXJxSDh1c3JPT2FPM0ozdXBfY0trWXhoR0JXWUlJR2V3cFl2MEZZQU80NXI3NFVRMVl5aElYXzU4aDZBX3ktREpNWmVPMDZ3X0diQzMzbEc3QkJyOVQ1eGRVOFpYRGxrVUpiVWdFUFMwRnE1aEE4OUJfVDdBSUlPTE0xdURmNE41ZGdqblZ2TWt4ejgxQnl2UF84aVhaX00tVWxyQWw2UE9ERkYzcl9hQ29QZktBajd6SXpqWmI0U0ZKTVZzbWs1MUlOci05TlAyOF9YdjlnRWVrZEp2YWl0YlBmMUdlcmdsZjZKa2VPci1xeUJqNDdQakdiTmVIdW9hLVJNOWhWVmt6bHB6am0zWVBtUzRHWW1aLWw3eA?oc=5
+
+## Major Business & Market Deals
+
+- **LIC Appoints Sonija M. S. as Chief Financial Officer**  
+  _BimaBazaar_ · 2026-11-25 · score 15
+  <p>Life Insurance Corporation of India (LIC) has appointed Sonija M. S. as its Chief Financial...</p>
+<p>The post <a href="https://bimabazaar.com/uncategorized/lic-appoints-sonija-m-s-as-chief-financial-officer">LIC Appoints Sonija M. S. as Chief Financial Officer</a> first appeared on <a href="https://bimabazaar.com">Bimabazaar.com</a>.</p>
+  https://bimabazaar.com/uncategorized/lic-appoints-sonija-m-s-as-chief-financial-officer
+- **Keyur Parekh Appointed Chief Strategy Officer & Chief of Staff at Bharti AXA Life Insurance**  
+  _https://hrtoday.in/_ · 2026-11-26 · score 15
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxQTlZ6dFpveEF1bGE5UF8tUWJBSGRSMzRJelVBTmZGOHhBUWh6NldkQV9YYWFzYzdLTWhRbXZFSm41aXFVamp0b1BpZjJmbXREWE5yRU4wNGRMV21QN3hNdVVOYjZDRDc0aXNVTFRoN2xYNHdoUER1WndSVG5HczhUOTZncFZSR0ZmQWppSmNDemVaWkNuX3BOZFBkc3BoMWVpajZDdHV0QU1GYlpKT3c?oc=5
+- **CrowdStrike to acquire Zscaler in record $43.9 billion all-stock deal**  
+  _Business Standard_ · 2026-11-24 · score 12
+  https://news.google.com/rss/articles/CBMizgFBVV95cUxPbkFPeXZFUkxtYWdrSExPS21ISjl0TTBDZnN2U2Exek9NTTg0Y3dVeEphMUJLVHZxNFIyN0RRZGdseEc3anRPQkpicjRzVGFibHp2a0l4MmlVUnAxUE40Ui1FejBDZVl3WUtLeHdxQVYzcnhYd3dNUkswby1LTERWU2prbC1OdGFDV0pfUl82OU1BcC1qYmpaVUUySjJ4bTNmaWlpQXF0aTVybTdieVZlR2dLWkNTNlpPVVpuaThwaEtUdnpsLWE0bXFSSVc4QdIB0wFBVV95cUxOczZfQVZSUlhFOXVBeXJHTjJ2SUE2OVgxampPck96MUcyVzhiTFhic2gybkE2Njg4RnNtZTByLWZENV9MNEgzb1VvM1dRN2JrZHU1Tm9COFVfbk9nbTN5dVI0QkNWdXVPTFVSZW1iR3RwTTRrZzJ0VmlEMmNnUUdibVl3Ym9zNmQ4cWZJWmtyWW9nV0hlb29RbnN0T1lDMTEwdjhBSlFZWElFS1hndVlMeGI4dGJGODV4dmVzNTV4a1JDNnZOeW90WHFsOUs5cWEzcmFV?oc=5
+- **LIC appoints a new CFO and appointed actuary**  
+  _Asia Insurance Post_ · 2026-11-25 · score 12
+  https://news.google.com/rss/articles/CBMiV0FVX3lxTE9US2ktX0RQOFAzNFJLcGxmbjF6NGxJUDZJZGNKekFQTGxaYmEwczg4Rlp1bmVaSEVfWGZTa1lIYlI5OEpKN1ZvYmpkZzhjTGJIaXkwNXRRSQ?oc=5
+- **SpaceX, Tesla appoint five directors to guide merger talks**  
+  _BusinessLine_ · 2026-11-24 · score 11
+  https://news.google.com/rss/articles/CBMi0AFBVV95cUxPVlNVMnpzc1dTRDVObHFEc0EwNlFOOEw2X1NFSFZQLVhfbVBaUzItVl9PYmtTeWZyZ3B4RF9hT2FpNWw3T1cxLVRFY093VDB3YzZvMTV4bS1PekI4Zlk4MzgxSzRBUnNHQkR0TTN2ZnhTVm5oQVVhbHh4NVhvNDd3U1VZWHdtckxSRVJldjQxLTVnTlZ1ZmFDQWo0cVg3Rmo0NnFTbkNsUkFzN3VEdjc0NGh4QlNGUlo2MEVhQTN0cDBRQ1FuNnEyT2tFSElSMzVP0gHXAUFVX3lxTE44Z3M4aFlmUDhTa1lzQXgyN3EweHd0SlZaV0oweEVZZ29XelpGMjV0QnZqbzFkWVQ3ZEdDRlhiU0dTbU9mcFRYenJSZWkxWEJNSXlRWV9MWmNGQ0hiWXJLTHB5UFZuRnJXTUR6VzB2ZDRucWxSRFlfa3FlNmVMNkt3bFJjT05jbjI4M3RwaVVBbnNZRmo2T2x6bi1BVHd3SFdBYkxNWnM1MFpSbUx4eTRMdEN0U3VLOXM2TnVZcV9DR19DYWlrX2l6bzJpZHFPMHh3a000MEt3?oc=5
+- **Mahanadi Coalfields’ $953 Million India IPO Subscribed 1.5 Times**  
+  _Bloomberg.com_ · 2026-11-23 · score 11
+  https://news.google.com/rss/articles/CBMiswFBVV95cUxNTkNkQ3dOdFhpNmREQzJlSjlyNnZ1ZEd2ek56Ul9WbVIyUUswTnJzRUp2LUdnaTdjZ29QZy13YzRJeC1aQXRacnJLYWVxU19Mb2J4dFhtZExUUDRXTXpidGVSTVUzMElvbU9lWTVYSEVjU01nYUpXaGwxTTRvcGNHcThoTGxQbmJRcC1kNG1BWjdxUmt0LTUyU0ZvYU5oMzlndG1rZFMzTDZlREhNakpiMFhVYw?oc=5
+
+## Regulatory Actions & Corporate Governance
+
+- **IRDAI fined Star Health Rs 2 crore penalty for unfair claim deductions & rejections; what policyholders should know?**  
+  _Deccan Herald_ · 2026-11-22 · score 24
+  https://news.google.com/rss/articles/CBMi-wFBVV95cUxQeTFkSWxjOWN0NU9VbjRXUFUzdXhRdUdEVU5vVUpFMURYcHRJWGRVVUdfbGlEaVl2U1hwS2VJdlc1LU5mODg1UHZHSng4S1NXUWNLT1JQVGhpdVJYMGVzYXExX1ZGOWVTd1daNDdSN25NRkRiLTJEZ3JPODVGT1NBcTYxTFktWVYwRlpqVFFFTDZPMWRxTDI4U2JVSklFeUlLVmZrVVF1WGZpNU9JYlJuN0NtMUFRblNUU2N6S1V3bC1UeGFydDZncU5feVN6N0hZOVU2MHZpVUNkR2N4SHlxNjBVZEVHd1MxQWQ2ZkdJOElwRlhZSGZjYmM2Yw?oc=5
+- **HDFC Life jumps nearly 4% as IRDAI panel eases commission-cap fears**  
+  _TradingView_ · 2026-11-25 · score 18
+  https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZGNPQ0dRdjNUYTRhb2tKUlk1QmRDOTdINE9zNFprVWFWT01oRUVkRUhvLUpiT0hTQW56VWpHZUxIclBPdG9NVHhjUF9WVVFXcElSZWxPS2lhXzRubFFONHloQmF6djBwakN2VUlNMVVOT1E5NGduRVFIMW5hTnlGWmFxTHZzVXp1SDhBMERfdHZJRGk5ZDUwRzJaNEtqNEZiQTdpWkJDb3Y3bFlySUtZX19ncF9OVHRWU3hVdG1xSGs?oc=5
+- **IRDAI forms expert panel on distribution, commission reforms**  
+  _The Hindu_ · 2026-11-23 · score 16
+  https://news.google.com/rss/articles/CBMivwFBVV95cUxOR1R0VGl1UjFmdElOY1dkMnRJRzYxWF9iTGdIZUFXNlBva1pVUDZTY3k2WURkQ1FlOUdFMTVYa0FRT3Y5bjFVb014VC0tTUpHZDkwbG9sbGNaalotd1VfN0NNbnpUcEtMeFVCMVp6SjlkbHRfQm80UWdnb2k5eHJWdHJtRm5qVzZTdGpRdVpJbW5Qb3YyZUd4SkRBUldJRnNXd1JfRHY3SzV6d1BzY2xSZEU2eVN1TUhNNHE0VVozRdIBxgFBVV95cUxQckZDcTBiQ3FucGlhdmc3TlZkMEJPX0ZKRHJSdHBuMXFHdjc5bnJ3ZTNkczFWN1BpcGdINmE2WmZGTVBaMmlDQlJlRWl3bHpJMDlPWmpocUdETlRjZTFCS3JkRlJHWkhQeXFVVVF1VFBpTFFKTEFCS0tIRW01eUpDcUVmSEVKN0lUM2p2T3ZMZU03dTdRUnROWnU3V2JDaE9fN1owMDBXRVdRd0NtM1RnQS1LNkhlTWhYYmNPeEgxSnNoem82UVE?oc=5
+- **IRDAI Study Groups to Bring Real-Time Health Claim Tracking**  
+  _Elets BFSI_ · 2026-11-25 · score 16
+  https://news.google.com/rss/articles/CBMiaEFVX3lxTE1vSk92SWVXS25jYzZTRVM1ZmxxQkdFc3dMcEdXUnZxS2VhLWxWbFhha1YwV1RZT2VwZk5JLXZJYi12UzdyUXloTEpOTzZhNHFsTm5Mb0o3dU9XSWprM1ZYQ0JvYlRYVVYz?oc=5
+- **IRDAI Organises Grievance Redressal Camp in Kolkata to Strengthen Policyholder Support**  
+  _ANI News_ · 2026-11-26 · score 16
+  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQN0d1V1haa3gwX0JzRi01SmZMdDZObG1WRzJ2Q2JEeURzenk5X1A2VzRFTFh0T20teVNHTUk5SjdSQ19OdFYtN1hYaWxGd0ZFd2pTOXhLbnFYcjZzT1d6ZmlIQWVFNk51SFJaNk9DbktESzdESzJLTGpRbU55YlFwd3N4V2t5bmpBZHBPTzZScnFkX3liYVA3eGd4dnhHb0RhcGgtc19BcWhJcXhKQm50RXVhaVliSWQxM3FoMnFiZlZkXzJXb2xTdnlEcTU1ZlY5MmtF?oc=5
+- **IRDAI weighs return of hard commission caps after cost spiral**  
+  _Elets BFSI_ · 2026-11-23 · score 16
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxOVlRYZlJOTDRCV2Z3Q0xFODVCcGtVREdMb3RadS1NUURScWlsRmpQeWlxd2pqRU52N3hnZWl6Y1ZHc0QxVktFR2x4QzdsQWlTenpHRzVFbkpyQlB2ejVLTFBCOFZOT0FodkhhVnRRM2w4ZG90RmFLNmNqZW9pblpNTlRjQ0R6ckFrRkpndW9HM1JDQkdpRFE?oc=5
+
+## Industry & Premium Trends
+
+- **General Insurance Council Entrusts Zurich Kotak General Insurance with Grievance Redressal Camp in Dehradun Under the Guidance of IRDAI**  
+  _https://www.indiagazette.com/_ · 2026-11-24 · score 24
+  https://news.google.com/rss/articles/CBMiiwJBVV95cUxONkJoSUV5VTFiYnYxa3RCeC1jZWkyRnN4c1lmY0FTZ1k4cDYwckVlZnNhS0VTdi1LT1liaUZMR2JjTWFwTUQxc3FfUk5ITThDRUxMcC15YWI5ZmY0NEdENG9kTEdpYXZkMWRWeDQyYVFzeTNEbFdMaFBtODRpVW01ZDNoeUx1aVo3TE96QlZ4QzZKNnlIZ1I2enFSWjVtUFRjR2tHZGJISFVxbmRTQVVuaTBjRE5yQUJYR1QyLVBwZkFWaHhpNk9MaXpYcDRVTXhUSzJtTXdpRE5OTmJjbVFKRC1MbVhseEV3ZDRscXFoSGxFak1rZF9jZlpNLVYySU9TY29rZjRfeHd2MVE?oc=5
+- **IRDAI and General Insurance Council Along with Universal Sompo General Insurance Concludes Grievance Redressal Camp in Amaravati**  
+  _Business Standard_ · 2026-11-23 · score 19
+  https://news.google.com/rss/articles/CBMiswJBVV95cUxNbnFweTBsQkhhZGFrdUhTMmZ6WTVhdlZiTklhQ1J6LWZ3bFNqbGYyOXV6VWp1WjhOMGRCOWtWQ1pHbXVVLXJpbmlEUXFzMXRpUTgtaEg2MkFCb3VGdlc4WmFrMnRONWdrTzBDY3E0bGhlU19GTTlac1N6SkFsRHljNUJ3WG1MVWNkSUZsbTFkY1NEU0RJSWRnMXVtSFpZUWhsWmkwOFBOeWlNazlmUE5ERDk1dzNDZUlxN0IyRzdmbTB6ZUF6eTRwWW44cGJJek9iMTFKa1JYbUxaOWkzNDRnd215UEJtb2JJMGRtS0xld3hjTS00Y2JYYktsWUVsemlFOXZ5M1JSS3I3dElWNFRMX1JoMkR3V1AxS0dqZ21kRVU2QXUyX0R6cDVjZGtmWFJaRUM40gG4AkFVX3lxTE9scUlZb0E3N1gweUZHaXdQM21QYWhHVnRkbkJuVXJxSDh1c3JPT2FPM0ozdXBfY0trWXhoR0JXWUlJR2V3cFl2MEZZQU80NXI3NFVRMVl5aElYXzU4aDZBX3ktREpNWmVPMDZ3X0diQzMzbEc3QkJyOVQ1eGRVOFpYRGxrVUpiVWdFUFMwRnE1aEE4OUJfVDdBSUlPTE0xdURmNE41ZGdqblZ2TWt4ejgxQnl2UF84aVhaX00tVWxyQWw2UE9ERkYzcl9hQ29QZktBajd6SXpqWmI0U0ZKTVZzbWs1MUlOci05TlAyOF9YdjlnRWVrZEp2YWl0YlBmMUdlcmdsZjZKa2VPci1xeUJqNDdQakdiTmVIdW9hLVJNOWhWVmt6bHB6am0zWVBtUzRHWW1aLWw3eA?oc=5
+- **LIC Directed to Pay ₹50 Lakh Accident Benefit to Lawyer’s Family**  
+  _BimaBazaar_ · 2026-11-26 · score 14
+  <p>The Haryana State Consumer Disputes Redressal Commission has directed the Life Insurance Corporation of India...</p>
+<p>The post <a href="https://bimabazaar.com/insurance-news-and-information/insurance-news/lic-directed-to-pay-%e2%82%b950-lakh-accident-benefit-to-lawyers-family">LIC Directed to Pay ₹50 Lakh Accident Benefit to Lawyer’s Family</a> first appeared on <a href="https://bimabazaar.com">Bimabazaar.com</a>.</p>
+  https://bimabazaar.com/insurance-news-and-information/insurance-news/lic-directed-to-pay-%e2%82%b950-lakh-accident-benefit-to-lawyers-family
+- **Tata AIA Life Insurance Conducts Grievance Redressal Camp in Thiruvananthapuram**  
+  _Business Standard_ · 2026-11-26 · score 14
+  https://news.google.com/rss/articles/CBMi8gFBVV95cUxPRkVBb1Q4RE9BNXZRcVduX3VjVGI1ZkJqTS01MkdZWi0yakJ6aTJ0T3ZzekFIQWNtTktWZ3FjNmZnQV9Nc1ZvdEJpRU9GVS1rUDRYSmkya1lheVJ5WDBIWVNfcHFTdGIxdTQyQ2lBeDc4TUlURkF6cW5vZzVwdFZlWEFSdF9tSlFRLVpuZllTWE83dWVaMEdzUFl1YlJwMkFuU1hkU3dJdUQ1U0lwSV9iSTJ5a0tHamUzUjVJMDgwNTBNbmQ1bHV4NmhWWEhKZU11ZDRIYnpWY3BJeFZkSjRFWkpEUGdLRVY5MkI2OFNmdnFSUdIB9wFBVV95cUxQckFrT2U3VGVRVDdYaVBKQ2VfMlhwN0tWdDJCRGV4Nm1LX05zdENFRjdYOTdqS29Hd0thZTNoMXAtNjBrQzIzUEU2YlU4OEI1OWRLX19KbW05Slo2ZU5jN0dXOEZleS1qSGttdldGdmtKdjZiU2pZZVUwbnVfS0luQXhWMlp2WVo1UGMyWjRzYW1kMnlsbVdmeGF4RzlNTDA2OEJ5UkVkRC1oVV9Zb19IcTZyOGVSeVlaa3F2RnZXOThiTXRZYjN5bmM3TGx0U0pNTV9UbGxOR05TUVNoZzR3WThlbW5sUnRmZVR1dUdEM2hiWmJWMzdn?oc=5
+- **ICICI life insurance rejects Rs 1.75 lakh insurance claim citing pre-existing hypertension; Varanasi cons**  
+  _The Times of India_ · 2026-11-24 · score 12
+  https://news.google.com/rss/articles/CBMizgJBVV95cUxOM2VIcUdFYXNWcnBFdExsZmd3SUEwYUNoclliUV9Sb2NLeVNVQTZKRTZxQ1B5SGlLNnZxd0JDeEl0aWE4WnZWQmk1elViVGdtYS00MG84MFFpS1Z2Rk01OXdLbFNmY05SSDJIN2ZXSlhzSk5SdGlxSTFVUktDWXp1YkM4Z2V5ZVhQZlRKdUNjcDBhR0JmeTFJdnlkMkU0RENQNWVlOUhySDFmd3Qtemdoa3F5TTFMYWVaNkxxMzNqVkZLNms0a01vMnFIMXdGUUhGR05XNXRieG1peVBhZ0VhWE1qYTZPOHdpUGlHek1URmRRUl9FakhjcnZ2cW1jVTE3bTFGZF9RR19sLVVqUUdDLWp5TEtHbXQyOFZ6dzdYNFpsc3lIYTJzdzNscjlkMDZoR2NFek9yR1lEM3RDX3U1OTJ1SFo4MTJ3MjRnMTRR0gHTAkFVX3lxTE9GakZ2bVpEM29PRTJaaElWd3ZjQUtwanpLRm5ibHg1UmlNLWlRbzFmZE5mNWNpbjZLWjVRYVN4RUVFcmg1d0t2a1ZpZWJVQ2gwUnhXZUVvM0N2M2FsUENHR25DQnIyQ09IQ0F3emc3NWVVWHpCZWlLOU9WWlpRUzNVakI4ZWZHOVBxWlkzbWlJWkFQY01Uck9UVFZQSl9pb01EaUVCcFVKRzg5ODJoZkhqQ2RjT1haRzlXWXYyVzNPb2tlVHJZTVN6b1ZLVklOalFQcEVSYWhNTk00d3M0cUVuV2lWeThSTG5pNzcwWHgwSzd5ZTBVZTdHRDhKcXhadlBoMnRUOWlpOGMxV1hSRjhCTWdxNVR5bDJWRU1zZ0J1MWwwRTNfTnVYeWY0X3JhY09qRmpLYzF3MHduTDlwWjhxN2Voa1JZaW53RjM4Vk9qeGdDTQ?oc=5
+- **NCDRC holds LIC liable for its agent's fraud after premium paid by customer diverted, misutilised**  
+  _Bar and Bench_ · 2026-11-24 · score 12
+  https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSzZYTmlVWVAxYThqdF9aM1NJandJSzhFVmV3b1gzSnpkaGszSGN5MV9YdkdpZy0xcHNERjZlN3A5UkZNVzFRU09lMjFyQVE2aUkwMUZBa1FRa3RueTdnZC0wQXBQdlNMWXZIbXdvRkF5VmdqdF9OOURwQ05mVldyWlNCY2I1RVZ4Rml1Y200RG1aTktlam9JUnBjQzRQNEpabmp1RTZ6OUxFZko4OXk0ZDFnVVYwYlU2TVNvMzllQ2FYbWdUeGRQNkQxY2hNVXNlcjQzQlJR0gHjAUFVX3lxTFB3em1LVU9YclZkRVc2am1oX2hPbVBWY1I0dUdpcXRrVkV3OWJ4MlVRQ2tiWkU5UHA1VjJ6MTM4UkwzVVFhOTZlSWJ0b0RFbWwwWEJLNzJaNVk0QkNlOFBTb2lmUktxMFNkTFFpdFdpcjljSzdiTFNnak50dHAwaVhBU2FJa0ZTaWxOdlhQNi1Bc0QwYzltcVE0M1d3MWY4U2ljM0x6VEw0RUFZZFlRczVSMVN6bXJkaDZvRF8zOUFpUFVGbkJsYVk3UHVqRFRDaDRLaFc4M0xJMS0xd2N4aUhhelZv?oc=5
